@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2D Pool – Support</title>
+<style>
+  :root {
+    --bg: #f6f7f5; --card: #ffffff; --text: #1d2420; --muted: #5d6862;
+    --accent: #1f6b45; --line: #dfe4e0; --felt: #3f9a3a;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121614; --card: #1b201d; --text: #e6ebe8; --muted: #9aa59f; --accent: #5cc48c; --line: #2c332f; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: max(24px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  .hero {
+    background: radial-gradient(circle at 40% 40%, #55b24a, #2f7a2b 70%);
+    border: 10px solid #6b3a26; border-radius: 22px; color: #fff;
+    padding: 28px 24px; text-align: center; box-shadow: 0 6px 20px rgba(0,0,0,.18);
+  }
+  .hero h1 { margin: 0; font-size: 2rem; letter-spacing: .04em; text-shadow: 0 2px 4px rgba(0,0,0,.35); }
+  .hero p { margin: 6px 0 0; opacity: .92; }
+  nav { display: flex; gap: 8px; margin: 20px 0 8px; flex-wrap: wrap; }
+  nav a {
+    text-decoration: none; color: var(--accent); border: 1px solid var(--line);
+    padding: 6px 14px; border-radius: 999px; background: var(--card); font-weight: 600; font-size: .9rem;
+  }
+  section.lang { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px 24px 20px; margin-top: 20px; }
+  h2 { font-size: 1.35rem; margin: 20px 0 8px; }
+  h3 { font-size: 1.05rem; margin: 22px 0 6px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  .contact { background: var(--bg); border-radius: 10px; padding: 12px 16px; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 28px; }
+  @media (max-width: 480px) { section.lang { padding: 4px 16px 16px; } .hero h1 { font-size: 1.6rem; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <h1>2D POOL BILLARD</h1>
+    <p>Support · Version 2.0</p>
+  </div>
+  <nav><a href="#de">Deutsch</a><a href="#en">English</a><a href="privacy.html">Datenschutz / Privacy</a></nav>
+
+  <!-- ===================== DEUTSCH ===================== -->
+  <section class="lang" id="de" lang="de">
+    <h2>Über das Spiel</h2>
+    <p>2D Pool ist ein schnelles Pool-Billard-Spiel für iPhone und iPad. Ziel ist es, alle neun Kugeln eines Racks mit möglichst wenigen Stößen und in möglichst kurzer Zeit zu versenken – Frame für Frame, so lange Deine Leben reichen.</p>
+
+    <h3>So wird gespielt</h3>
+    <ul>
+      <li><strong>Zielen:</strong> Mit den beiden Dreh-Buttons richtest Du das Queue aus. Die Hilfslinie zeigt die Stoßrichtung.</li>
+      <li><strong>Stoßen:</strong> Tippe auf den Stoß-Button. Die Leiste zeigt die Stoßstärke.</li>
+      <li><strong>Versuche:</strong> Versenkst Du mehrmals hintereinander keine Kugel, kostet Dich das ein Leben.</li>
+      <li><strong>Leben:</strong> Fällt die weiße Kugel in eine Tasche, verlierst Du ebenfalls ein Leben. Sind alle Leben weg, ist das Spiel vorbei.</li>
+      <li><strong>Frames:</strong> Sind alle neun Kugeln versenkt, geht es mit einem neuen Rack weiter.</li>
+    </ul>
+
+    <h3>Bestenliste</h3>
+    <p>Wenn Du bei Game Center angemeldet bist, wird Deine Punktzahl in der Bestenliste eingetragen, und Du kannst Dich mit anderen Spielern vergleichen.</p>
+
+    <h3>Häufige Fragen</h3>
+    <p><strong>Ich sehe keine Bestenliste.</strong><br>Melde Dich in den iOS-Einstellungen unter <em>Game Center</em> an und starte die App neu.</p>
+    <p><strong>Wie ändere ich meine Werbe-Einstellungen?</strong><br>In den iOS-Einstellungen unter <em>Datenschutz &amp; Sicherheit → Tracking</em>. Das Einwilligungsformular erscheint wieder, wenn Du die App löschst und neu installierst.</p>
+    <p><strong>Die Buttons liegen auf dem iPad ungünstig.</strong><br>In den iOS-Einstellungen unter <em>2D Pool</em> kannst Du alternative Button-Positionen aktivieren.</p>
+
+    <h3>Kontakt</h3>
+    <p class="contact">Fragen, Probleme oder Ideen? Schreib mir eine E-Mail an <a href="mailto:info@chrisbecker.biz">info@chrisbecker.biz</a>. Bitte gib Dein Gerätemodell und Deine iOS-Version an.</p>
+  </section>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section class="lang" id="en" lang="en">
+    <h2>About the game</h2>
+    <p>2D Pool is a fast-paced pool game for iPhone and iPad. Your goal is to pot all nine balls of a rack with as few shots and in as little time as possible – frame after frame, for as long as your lives last.</p>
+
+    <h3>How to play</h3>
+    <ul>
+      <li><strong>Aim:</strong> Use the two rotate buttons to turn the cue. The guide line shows the direction of your shot.</li>
+      <li><strong>Shoot:</strong> Tap the shoot button. The bar shows the shot power.</li>
+      <li><strong>Tries:</strong> If you miss several shots in a row without potting a ball, you lose a life.</li>
+      <li><strong>Lives:</strong> Potting the cue ball also costs a life. When all lives are gone, the game is over.</li>
+      <li><strong>Frames:</strong> Once all nine balls are potted, a new rack is set up.</li>
+    </ul>
+
+    <h3>Leaderboard</h3>
+    <p>If you are signed in to Game Center, your score is submitted to the leaderboard so you can compare yourself with other players.</p>
+
+    <h3>FAQ</h3>
+    <p><strong>I can’t see the leaderboard.</strong><br>Sign in to <em>Game Center</em> in iOS Settings and restart the app.</p>
+    <p><strong>How do I change my ad settings?</strong><br>In iOS Settings under <em>Privacy &amp; Security → Tracking</em>. The consent form appears again if you delete and reinstall the app.</p>
+    <p><strong>The buttons are awkward to reach on iPad.</strong><br>In iOS Settings under <em>2D Pool</em> you can enable alternative button positions.</p>
+
+    <h3>Contact</h3>
+    <p class="contact">Questions, problems or ideas? Email <a href="mailto:info@chrisbecker.biz">info@chrisbecker.biz</a>. Please include your device model and iOS version.</p>
+  </section>
+
+  <footer>© 2026 Christian Hahn</footer>
+</main>
+</body>
+</html>
